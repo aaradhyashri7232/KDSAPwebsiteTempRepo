@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Impact | KDSAP @ U-M</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="impact.css" />
+  </head>
+  <body class="page-secondary">
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="brand">
+          <img class="brand-logo brand-logo-kdsap" src="assets/nav_bar_images/kdsap_logo.png" alt="KDSAP" />
+          <span class="brand-title">KDSAP <span style="color: var(--kdsap-orange)">@ U-M</span></span>
+          <img class="brand-logo brand-logo-um" src="assets/nav_bar_images/um_logo.png" alt="University of Michigan" />
+        </a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="what-we-do.html">What We Do</a></li>
+            <li><a href="impact.html" class="active">Our Impact</a></li>
+            <li><a href="screenings.html">Screenings</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="chapter.html">Our Chapter</a></li>
+            <li><a href="contact.html" class="btn btn-orange">Partner With Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-banner">
+      <span class="hero-badge">Statewide Reach</span>
+      <h1>Our Impact Across Michigan</h1>
+      <p>Follow our screenings, community partners, and future statewide reach.</p>
+    </div>
+
+    <div class="impact-strip reveal" aria-label="KDSAP impact totals">
+      <div class="impact-grid">
+        <div><div class="stat-num" data-impact-stat="screenings">0</div><div class="stat-label">Screenings Hosted</div></div>
+        <div><div class="stat-num" data-impact-stat="people">0</div><div class="stat-label">Community Members Screened</div></div>
+        <div><div class="stat-num" data-impact-stat="counties">0</div><div class="stat-label">Michigan Counties Reached</div></div>
+        <div><div class="stat-num" data-impact-stat="partners">0</div><div class="stat-label">Partner Events</div></div>
+      </div>
+    </div>
+
+    <main class="impact-page">
+      <section class="impact-story" aria-labelledby="impact-story-title">
+        <div class="impact-story-heading">
+          <span class="section-tag">Where We Work</span>
+          <h2 id="impact-story-title">From one hub to statewide possibility</h2>
+        </div>
+        <div class="impact-layout">
+          <div class="impact-steps">
+            <article class="impact-step active" data-counties="26161" tabindex="0">
+              <span class="impact-step-number">01</span>
+              <h3>Ann Arbor &amp; Washtenaw Hub</h3>
+              <p>Our home base pairs free kidney screenings with physician consultation and student-led outreach.</p>
+            </article>
+            <article class="impact-step" data-counties="26163,26125" tabindex="0">
+              <span class="impact-step-number">02</span>
+              <h3>Southeast Michigan Expansion</h3>
+              <p>Wayne and Oakland partnerships bring accessible health education beyond campus.</p>
+            </article>
+            <article class="impact-step" data-counties="26065,26081" tabindex="0">
+              <span class="impact-step-number">03</span>
+              <h3>Mid-Michigan &amp; Partner Clinics</h3>
+              <p>Ingham and Kent connections support regional clinics and community health events.</p>
+            </article>
+            <article class="impact-step" data-counties="26081,26161" tabindex="0">
+              <span class="impact-step-number">04</span>
+              <h3>Future Statewide Outreach</h3>
+              <p>Our next chapter expands repeat partnerships across Michigan, with communities leading the way.</p>
+            </article>
+          </div>
+
+          <div class="impact-map-column">
+            <div class="impact-map-panel">
+              <div class="impact-map-heading">
+                <div>
+                  <span class="section-tag">Michigan reach</span>
+                  <h3>Community screening map</h3>
+                </div>
+                <button class="impact-reset" type="button" hidden>Reset View / Replay</button>
+              </div>
+              <div class="impact-map-wrap">
+                <svg id="michigan-map" viewBox="0 0 760 620" role="img" aria-label="Interactive county map of Michigan"></svg>
+                <div class="impact-map-controls" aria-label="Map zoom controls">
+                  <button type="button" data-map-action="zoom-in" aria-label="Zoom in">+</button>
+                  <button type="button" data-map-action="zoom-out" aria-label="Zoom out">−</button>
+                </div>
+                <div class="impact-tooltip" role="status" aria-live="polite" hidden></div>
+                <p class="impact-map-hint">Scroll to zoom · Drag to pan</p>
+              </div>
+              <div class="impact-legend" aria-label="Map legend">
+                <span><i class="legend-dot soft"></i>No screenings</span>
+                <span><i class="legend-dot light"></i>1–2</span>
+                <span><i class="legend-dot active"></i>3–5</span>
+                <span><i class="legend-dot high"></i>6+</span>
+              </div>
+              <p class="impact-data-note">Washtenaw values are the current chapter figures; Wayne, Oakland, Ingham, and Kent entries remain clearly marked placeholders.</p>
+              <p class="impact-map-status" aria-live="polite">Select a county or story step to explore.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="impact-summary" aria-labelledby="impact-summary-title">
+        <div class="section-header reveal">
+          <span class="section-tag">Community Snapshot</span>
+          <h2 id="impact-summary-title">Places &amp; partners</h2>
+          <div class="accent-line"></div>
+        </div>
+        <div class="impact-card-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="what-we-do.html">What We Do</a>
+        <a href="screenings.html">Screenings</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="resources.html">Resources</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="chapter.html">Our Chapter</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p>&copy; 2026 <strong>KDSAP</strong> at the University of Michigan. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+    <script defer src="impact.js"></script>
+  </body>
+</html>

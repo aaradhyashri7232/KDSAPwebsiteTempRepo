@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | KDSAP @ U-M</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="brand">
+          <img class="brand-logo brand-logo-kdsap" src="assets/nav_bar_images/kdsap_logo.png" alt="KDSAP" />
+          <span class="brand-title">KDSAP <span style="color: var(--kdsap-orange)">@ U-M</span></span>
+          <img class="brand-logo brand-logo-um" src="assets/nav_bar_images/um_logo.png" alt="University of Michigan" />
+        </a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="what-we-do.html">What We Do</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+            <li><a href="screenings.html">Screenings</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="chapter.html">Our Chapter</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-orange active">Partner With Us</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="page-banner">
+      <span class="hero-badge">Get in Touch</span>
+      <h1>Contact &amp; Partner With Us</h1>
+      <p>
+        Request a free community screening or reach out about joining our
+        student chapter.
+      </p>
+    </div>
+    <section class="bg-light">
+      <div class="container">
+        <div class="grid-2 reveal">
+          <div>
+            <div class="card card-pad" style="margin-bottom: 1.5rem">
+              <h3>For Partner Organizations</h3>
+              <p>
+                Let us know your venue, preferred dates, and estimated
+                attendance so our outreach chairs can coordinate supplies and
+                physicians.
+              </p>
+              <p>
+                <strong>Email:</strong> kdsap-umich@umich.edu
+                <em>(placeholder)</em>
+              </p>
+            </div>
+            <div class="card card-pad">
+              <h3>For U-M Students</h3>
+              <p>
+                Find us on Maize Pages and Instagram for mass meeting dates,
+                volunteer training, and screening sign-ups.
+              </p>
+            </div>
+          </div>
+          <form
+            class="form-box"
+            onsubmit="
+              event.preventDefault();
+              alert(
+                'Submitted! Wire this to Formspree or a Next.js API route when live.',
+              );
+            "
+          >
+            <div class="form-group">
+              <label for="name">Your Name</label
+              ><input id="name" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label
+              ><input
+                id="email"
+                type="email"
+                placeholder="you@umich.edu"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="role">I am reaching out as a...</label
+              ><select id="role">
+                <option>Partner / Community Organization</option>
+                <option>Prospective U-M Student</option>
+                <option>Physician / Volunteer</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="msg">Message</label
+              ><textarea
+                id="msg"
+                rows="4"
+                placeholder="How can we collaborate?"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-orange" style="width: 100%">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="what-we-do.html">What We Do</a>
+        <a href="screenings.html">Screenings</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="resources.html">Resources</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="chapter.html">Our Chapter</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p>
+        &copy; 2026 <strong>KDSAP</strong> at the University of Michigan. All
+        rights reserved.
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

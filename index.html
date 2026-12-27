@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | KDSAP @ U-M</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="brand">
+          <img class="brand-logo brand-logo-kdsap" src="assets/nav_bar_images/kdsap_logo.png" alt="KDSAP" />
+          <span class="brand-title">KDSAP <span style="color: var(--kdsap-orange)">@ U-M</span></span>
+          <img class="brand-logo brand-logo-um" src="assets/nav_bar_images/um_logo.png" alt="University of Michigan" />
+        </a>
+        <nav>
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="what-we-do.html">What We Do</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+            <li><a href="screenings.html">Screenings</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="chapter.html">Our Chapter</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-orange">Partner With Us</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="full-hero">
+      <img
+        class="hero-photo"
+        src="hero-photo.jpg"
+        alt=""
+        onload="this.parentElement.classList.add('has-photo'); this.nextElementSibling.style.display='none';"
+        onerror="this.style.display='none';"
+      />
+      <div class="hero-photo-placeholder">Insert photo here</div>
+      <div class="full-hero-content">
+        <span class="hero-badge">University of Michigan Chapter</span>
+        <h1>Kidney Disease Screening &amp; Awareness <span>Program</span></h1>
+        <p>
+          Promoting Chronic Kidney Disease (CKD) awareness and prevention
+          through free community health screenings, physician consultations, and
+          educational outreach across underserved communities.
+        </p>
+        <div class="hero-actions">
+          <a href="screenings.html" class="btn btn-orange">Upcoming Screenings</a>
+          <a href="what-we-do.html" class="btn btn-outline-light"
+            >Join as a Student</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Strip -->
+    <div class="impact-strip reveal">
+      <div class="impact-grid">
+        <div>
+          <div class="stat-num">15+</div>
+          <div class="stat-label">Annual Community Screenings</div>
+        </div>
+        <div>
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Community Members Screened</div>
+        </div>
+        <div>
+          <div class="stat-num">80+</div>
+          <div class="stat-label">Active Student Volunteers</div>
+        </div>
+        <div>
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Free &amp; Open to All</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- How We Serve (Now with Photo Slots) -->
+    <section class="bg-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">How We Serve</span>
+          <h2>Two Audiences, One Mission</h2>
+          <div class="accent-line"></div>
+          <p>
+            Clear pathways for prospective University of Michigan students and
+            local partner organizations.
+          </p>
+        </div>
+        <div class="grid-2 reveal">
+          <div class="card">
+            <img
+              src="students-photo.jpg"
+              alt="U-M KDSAP Student Volunteers in Orange Shirts"
+              class="card-img"
+              onerror="
+                this.outerHTML =
+                  '<div class=\'card-img\'>Photo Slot: students-photo.jpg</div>'
+              "
+            />
+            <div class="card-pad">
+              <h3>For U-M Students</h3>
+              <p>
+                Receive hands-on clinical training in blood pressure, BMI, and
+                urinalysis, shadow Michigan Medicine physicians, and build
+                leadership in public health outreach.
+              </p>
+              <a href="what-we-do.html" class="card-link"
+                >Explore student roles &rarr;</a
+              >
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="partners-photo.jpg"
+              alt="KDSAP Community Health Screening Event"
+              class="card-img"
+              onerror="
+                this.outerHTML =
+                  '<div class=\'card-img\'>Photo Slot: partners-photo.jpg</div>'
+              "
+            />
+            <div class="card-pad">
+              <h3>For Community Partners</h3>
+              <p>
+                Host a free, non-invasive kidney health screening at your
+                clinic, faith center, or neighborhood hub. We bring the
+                supplies, volunteers, and supervising physicians.
+              </p>
+              <a href="contact.html" class="card-link"
+                >Partner with us &rarr;</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="what-we-do.html">What We Do</a>
+        <a href="screenings.html">Screenings</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="resources.html">Resources</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="chapter.html">Our Chapter</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p>
+        &copy; 2026 <strong>KDSAP</strong> at the University of Michigan. All
+        rights reserved.
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

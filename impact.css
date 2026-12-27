@@ -1,0 +1,438 @@
+.impact-page {
+  background: var(--white);
+}
+
+.impact-story {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+}
+
+.impact-story-heading {
+  max-width: 720px;
+  margin-bottom: 2.25rem;
+}
+
+.impact-story-heading h2 {
+  margin-top: 0.35rem;
+  color: var(--um-blue);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.08;
+}
+
+.impact-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.78fr) minmax(440px, 1.22fr);
+  gap: 3.25rem;
+  align-items: start;
+}
+
+.impact-steps {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.impact-step {
+  position: relative;
+  padding: 1.55rem 1.55rem 1.55rem 4.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: 0 8px 24px rgba(0, 39, 76, 0.06);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.impact-step:hover,
+.impact-step:focus-visible,
+.impact-step.active {
+  transform: translateX(6px);
+  border-color: var(--kdsap-orange);
+  box-shadow: 0 16px 34px -18px rgba(0, 39, 76, 0.28);
+  outline: none;
+}
+
+.impact-step.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 18%;
+  bottom: 18%;
+  width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: var(--kdsap-orange);
+}
+
+.impact-step-number {
+  position: absolute;
+  left: 1.25rem;
+  top: 1.55rem;
+  color: var(--kdsap-orange);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.impact-step h3 {
+  color: var(--um-blue);
+  margin-bottom: 0.45rem;
+  font-size: 1.12rem;
+}
+
+.impact-step p {
+  color: var(--text-muted);
+  line-height: 1.58;
+  font-size: 0.92rem;
+}
+
+.impact-map-column {
+  min-width: 0;
+}
+
+.impact-map-panel {
+  position: sticky;
+  top: 100px;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--kdsap-orange-pale);
+  box-shadow: var(--shadow);
+}
+
+.impact-map-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 0.25rem 0.5rem;
+}
+
+.impact-map-heading h3 {
+  color: var(--um-blue);
+  margin-top: 0.15rem;
+}
+
+.impact-reset {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--um-blue);
+  padding: 0.55rem 0.8rem;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.impact-map-wrap {
+  position: relative;
+  min-height: 430px;
+  display: grid;
+  align-items: center;
+}
+
+.impact-map-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 0.55rem;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 1.5rem);
+  padding: 0.28rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  box-shadow: 0 2px 8px rgba(0, 39, 76, 0.1);
+  pointer-events: none;
+}
+
+#michigan-map {
+  display: block;
+  width: 100%;
+  max-height: 570px;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+
+#michigan-map:active {
+  cursor: grabbing;
+}
+
+.impact-map-controls {
+  position: absolute;
+  right: 0.85rem;
+  top: 0.85rem;
+  z-index: 6;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.impact-map-controls button {
+  min-width: 2.15rem;
+  height: 2.15rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--um-blue);
+  box-shadow: 0 3px 10px rgba(0, 39, 76, 0.12);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.impact-map-controls button:focus-visible,
+.impact-reset:focus-visible {
+  outline: 3px solid var(--um-maize);
+  outline-offset: 3px;
+}
+
+.impact-counties path {
+  vector-effect: non-scaling-stroke;
+  transition: fill 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+
+.impact-counties path:hover,
+.impact-counties path:focus-visible,
+.impact-counties path.selected {
+  outline: none;
+  stroke: var(--um-maize);
+  stroke-width: 2.2px;
+  filter: drop-shadow(0 0 4px rgba(255, 203, 5, 0.72));
+}
+
+.impact-counties path:focus-visible {
+  stroke: var(--um-maize);
+  stroke-width: 3px;
+  filter: drop-shadow(0 0 5px rgba(255, 203, 5, 0.85));
+}
+
+.screening-pins circle {
+  fill: var(--kdsap-orange-hover);
+  stroke: var(--white);
+  stroke-width: 2.5;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.impact-home-marker {
+  pointer-events: none;
+  filter: drop-shadow(0 3px 5px rgba(0, 39, 76, 0.28));
+  opacity: 0.72;
+}
+
+.impact-home-marker-ring {
+  fill: none;
+  stroke: var(--um-maize);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.impact-home-marker-house {
+  fill: var(--um-blue);
+  stroke: var(--white);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.impact-home-label {
+  fill: var(--um-blue);
+  stroke: var(--white);
+  stroke-width: 3px;
+  paint-order: stroke;
+  font-size: 8px;
+  font-weight: 800;
+  pointer-events: none;
+  text-anchor: start;
+}
+
+.impact-data-note {
+  margin-top: 0.55rem;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.impact-tooltip {
+  position: absolute;
+  z-index: 5;
+  width: min(255px, calc(100% - 1.5rem));
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--kdsap-orange);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: var(--shadow);
+  color: var(--text-main);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  pointer-events: none;
+}
+
+.impact-tooltip strong {
+  display: block;
+  color: var(--um-blue);
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.impact-tooltip ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.impact-tooltip a {
+  color: var(--kdsap-orange-hover);
+  font-weight: 700;
+}
+
+.impact-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+.impact-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 39, 76, 0.12);
+}
+
+.legend-dot.soft { background: var(--kdsap-orange-pale); }
+.legend-dot.light { background: #f49b65; }
+.legend-dot.active { background: var(--kdsap-orange); }
+.legend-dot.high { background: var(--kdsap-orange-hover); }
+
+.impact-map-status {
+  margin-top: 0.8rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.impact-summary {
+  background: var(--bg-light);
+  padding: 4.5rem 1.5rem 5.5rem;
+}
+
+.impact-card-grid {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.impact-card {
+  min-height: 210px;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--um-blue);
+  border-radius: var(--radius);
+  background: var(--white);
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 39, 76, 0.06);
+}
+
+.impact-card.reveal,
+.motion-ready .impact-card.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.impact-card:nth-child(even) {
+  border-top-color: var(--kdsap-orange);
+}
+
+.impact-card h3 {
+  color: var(--um-blue);
+  margin-bottom: 0.55rem;
+}
+
+.impact-card p {
+  color: var(--text-muted);
+  line-height: 1.55;
+  font-size: 0.88rem;
+}
+
+.impact-card strong {
+  color: var(--kdsap-orange-hover);
+}
+
+.impact-story-heading,
+.impact-step,
+.impact-map-panel {
+  animation: impact-enter 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.impact-map-panel {
+  animation-name: impact-panel-enter;
+}
+
+.impact-step:nth-child(2) { animation-delay: 0.08s; }
+.impact-step:nth-child(3) { animation-delay: 0.16s; }
+.impact-step:nth-child(4) { animation-delay: 0.24s; }
+.impact-map-panel { animation-delay: 0.12s; }
+
+@keyframes impact-enter {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes impact-panel-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 900px) {
+  .impact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-map-column {
+    order: -1;
+  }
+
+  .impact-map-panel {
+    position: relative;
+    top: auto;
+  }
+
+  .impact-map-wrap {
+    min-height: 330px;
+  }
+
+  .impact-map-panel {
+    max-height: calc(100vh - 7rem);
+    overflow-y: auto;
+  }
+
+  .impact-map-controls {
+    right: 0.55rem;
+    top: 0.55rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screening-pins circle,
+  .impact-step,
+  .impact-story-heading,
+  .impact-map-panel,
+  .impact-counties path {
+    animation: none !important;
+    transition: none !important;
+  }
+}
